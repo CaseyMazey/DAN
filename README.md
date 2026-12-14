@@ -90,6 +90,10 @@ Aufgaben anlegen, per Drag & Drop von „Geplant“ über „In Bearbeitung“ n
 - Fehlende Wochen seit Ausbildungsbeginn legt DAN von selbst an.
 - **Zeiträume** wie Urlaub, Krankheit oder Praktikum tragen sich automatisch in die betroffenen Wochen ein und kürzen die Soll-Stunden.
 
+So sieht der fertige IHK-Ausbildungsnachweis aus (Beispieldaten):
+
+<p align="center"><img src="docs/screenshots/ihk-bericht.png" alt="Vorschau des IHK-Ausbildungsnachweises als PDF mit betrieblichen Tätigkeiten, Unterweisungen und Berufsschulthemen" width="500"></p>
+
 ### Noten & Termine
 
 Fächer pro Ausbildungsjahr, Klassenarbeiten und Tests mit Datum und Uhrzeit, Noten mit Durchschnitt pro Fach und insgesamt.
